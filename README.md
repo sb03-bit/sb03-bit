@@ -1,4 +1,4 @@
-## Hi there 👋
+## 🗿
 
 <!--
 **sb03-bit/sb03-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
